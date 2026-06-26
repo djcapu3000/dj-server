@@ -1,0 +1,13 @@
+{
+  "name": "dj-stream-vibe-server",
+  "version": "1.0.0",
+  "description": "Servidor de audio en vivo y chat para DJ Station",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.1"
+  }
+}
